@@ -3,6 +3,7 @@ package com.franb;
 import com.franb.collections.CollectionsPractice;
 import com.franb.collections.MyArrayList;
 import com.franb.streams.StreamPractice;
+import com.franb.collections.AdvancedCollectionsPractice;
 
 public class Main {
 
@@ -28,5 +29,8 @@ public class Main {
         StreamPractice.runPractice();
         // 3. Prácticas basadas en Java.dev (Collections, Set, List, Immutable)
         CollectionsPractice.runPractice();
+        
+        // 4. Prácticas Avanzadas de Collections
+        AdvancedCollectionsPractice.runPractice();
     }
 }
